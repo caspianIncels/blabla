@@ -1,0 +1,1577 @@
+[
+  {
+    "image_id": "IMG_004",
+    "token_budget": 1024,
+    "visual_tokens": 972,
+    "vision_failure": true,
+    "first_invalid_module": "blocks.31.mlp.down_proj",
+    "logits_finite": false,
+    "seconds": 5.201446830999998,
+    "peak_vram_gib": 8.283754348754883,
+    "trace": [
+      {
+        "module": "blocks.30",
+        "max_abs": 10296.0,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.norm2",
+        "max_abs": 31.0625,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.gate_proj",
+        "max_abs": 64.8125,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.act_fn",
+        "max_abs": 64.8125,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.up_proj",
+        "max_abs": 71.125,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.down_proj",
+        "max_abs": 64832.0,
+        "nan": 0,
+        "inf": 2,
+        "nonfinite": 2
+      },
+      {
+        "module": "blocks.31.mlp",
+        "max_abs": 64832.0,
+        "nan": 0,
+        "inf": 2,
+        "nonfinite": 2
+      },
+      {
+        "module": "blocks.31",
+        "max_abs": 64896.0,
+        "nan": 0,
+        "inf": 2,
+        "nonfinite": 2
+      },
+      {
+        "module": "merger",
+        "max_abs": 36.25,
+        "nan": 4096,
+        "inf": 0,
+        "nonfinite": 4096
+      }
+    ]
+  },
+  {
+    "image_id": "IMG_022",
+    "token_budget": 1024,
+    "visual_tokens": 972,
+    "vision_failure": false,
+    "first_invalid_module": null,
+    "logits_finite": true,
+    "seconds": 1.2585326070000065,
+    "peak_vram_gib": 8.283754348754883,
+    "trace": [
+      {
+        "module": "blocks.30",
+        "max_abs": 11216.0,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.norm2",
+        "max_abs": 31.03125,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.gate_proj",
+        "max_abs": 55.65625,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.act_fn",
+        "max_abs": 55.65625,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.up_proj",
+        "max_abs": 61.9375,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.down_proj",
+        "max_abs": 48384.0,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp",
+        "max_abs": 48384.0,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31",
+        "max_abs": 48512.0,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "merger",
+        "max_abs": 35.75,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      }
+    ]
+  },
+  {
+    "image_id": "IMG_004",
+    "token_budget": 512,
+    "visual_tokens": 494,
+    "vision_failure": false,
+    "first_invalid_module": null,
+    "logits_finite": true,
+    "seconds": 0.7645324400000391,
+    "peak_vram_gib": 7.803419589996338,
+    "trace": [
+      {
+        "module": "blocks.30",
+        "max_abs": 10848.0,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.norm2",
+        "max_abs": 31.09375,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.gate_proj",
+        "max_abs": 54.65625,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.act_fn",
+        "max_abs": 54.65625,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.up_proj",
+        "max_abs": 62.9375,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.down_proj",
+        "max_abs": 47328.0,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp",
+        "max_abs": 47328.0,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31",
+        "max_abs": 47424.0,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "merger",
+        "max_abs": 30.84375,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      }
+    ]
+  },
+  {
+    "image_id": "IMG_004",
+    "token_budget": 768,
+    "visual_tokens": 768,
+    "vision_failure": true,
+    "first_invalid_module": "blocks.31.mlp.down_proj",
+    "logits_finite": false,
+    "seconds": 0.9573376240000471,
+    "peak_vram_gib": 8.079204082489014,
+    "trace": [
+      {
+        "module": "blocks.30",
+        "max_abs": 11896.0,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.norm2",
+        "max_abs": 31.03125,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.gate_proj",
+        "max_abs": 64.125,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.act_fn",
+        "max_abs": 64.125,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.up_proj",
+        "max_abs": 70.125,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.down_proj",
+        "max_abs": 64032.0,
+        "nan": 0,
+        "inf": 1,
+        "nonfinite": 1
+      },
+      {
+        "module": "blocks.31.mlp",
+        "max_abs": 64032.0,
+        "nan": 0,
+        "inf": 1,
+        "nonfinite": 1
+      },
+      {
+        "module": "blocks.31",
+        "max_abs": 64096.0,
+        "nan": 0,
+        "inf": 1,
+        "nonfinite": 1
+      },
+      {
+        "module": "merger",
+        "max_abs": 37.84375,
+        "nan": 2048,
+        "inf": 0,
+        "nonfinite": 2048
+      }
+    ]
+  },
+  {
+    "image_id": "IMG_004",
+    "token_budget": 1280,
+    "visual_tokens": 1230,
+    "vision_failure": true,
+    "first_invalid_module": "blocks.31.mlp.down_proj",
+    "logits_finite": false,
+    "seconds": 1.7076179749999483,
+    "peak_vram_gib": 8.543331146240234,
+    "trace": [
+      {
+        "module": "blocks.30",
+        "max_abs": 11664.0,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.norm2",
+        "max_abs": 31.0625,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.gate_proj",
+        "max_abs": 66.0,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.act_fn",
+        "max_abs": 66.0,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.up_proj",
+        "max_abs": 76.6875,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.down_proj",
+        "max_abs": 64960.0,
+        "nan": 0,
+        "inf": 4,
+        "nonfinite": 4
+      },
+      {
+        "module": "blocks.31.mlp",
+        "max_abs": 64960.0,
+        "nan": 0,
+        "inf": 4,
+        "nonfinite": 4
+      },
+      {
+        "module": "blocks.31",
+        "max_abs": 65056.0,
+        "nan": 0,
+        "inf": 4,
+        "nonfinite": 4
+      },
+      {
+        "module": "merger",
+        "max_abs": 40.625,
+        "nan": 8192,
+        "inf": 0,
+        "nonfinite": 8192
+      }
+    ]
+  },
+  {
+    "image_id": "IMG_004",
+    "token_budget": 1536,
+    "visual_tokens": 1485,
+    "vision_failure": true,
+    "first_invalid_module": "blocks.31.mlp.down_proj",
+    "logits_finite": false,
+    "seconds": 2.228119869000011,
+    "peak_vram_gib": 8.802186012268066,
+    "trace": [
+      {
+        "module": "blocks.30",
+        "max_abs": 11072.0,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.norm2",
+        "max_abs": 31.0625,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.gate_proj",
+        "max_abs": 63.84375,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.act_fn",
+        "max_abs": 63.84375,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.up_proj",
+        "max_abs": 72.375,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.down_proj",
+        "max_abs": 65216.0,
+        "nan": 0,
+        "inf": 2,
+        "nonfinite": 2
+      },
+      {
+        "module": "blocks.31.mlp",
+        "max_abs": 65216.0,
+        "nan": 0,
+        "inf": 2,
+        "nonfinite": 2
+      },
+      {
+        "module": "blocks.31",
+        "max_abs": 65312.0,
+        "nan": 0,
+        "inf": 2,
+        "nonfinite": 2
+      },
+      {
+        "module": "merger",
+        "max_abs": 43.6875,
+        "nan": 4096,
+        "inf": 0,
+        "nonfinite": 4096
+      }
+    ]
+  },
+  {
+    "image_id": "IMG_004",
+    "token_budget": 1792,
+    "visual_tokens": 1564,
+    "vision_failure": true,
+    "first_invalid_module": "blocks.31.mlp.down_proj",
+    "logits_finite": false,
+    "seconds": 2.3592321749999883,
+    "peak_vram_gib": 8.881585121154785,
+    "trace": [
+      {
+        "module": "blocks.30",
+        "max_abs": 11096.0,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.norm2",
+        "max_abs": 31.03125,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.gate_proj",
+        "max_abs": 63.9375,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.act_fn",
+        "max_abs": 63.9375,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.up_proj",
+        "max_abs": 75.25,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.down_proj",
+        "max_abs": 63904.0,
+        "nan": 0,
+        "inf": 3,
+        "nonfinite": 3
+      },
+      {
+        "module": "blocks.31.mlp",
+        "max_abs": 63904.0,
+        "nan": 0,
+        "inf": 3,
+        "nonfinite": 3
+      },
+      {
+        "module": "blocks.31",
+        "max_abs": 64000.0,
+        "nan": 0,
+        "inf": 3,
+        "nonfinite": 3
+      },
+      {
+        "module": "merger",
+        "max_abs": 45.5,
+        "nan": 4096,
+        "inf": 0,
+        "nonfinite": 4096
+      }
+    ]
+  },
+  {
+    "image_id": "IMG_004",
+    "token_budget": 2048,
+    "visual_tokens": 1564,
+    "vision_failure": true,
+    "first_invalid_module": "blocks.31.mlp.down_proj",
+    "logits_finite": false,
+    "seconds": 2.3611805489999824,
+    "peak_vram_gib": 8.881585121154785,
+    "trace": [
+      {
+        "module": "blocks.30",
+        "max_abs": 11096.0,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.norm2",
+        "max_abs": 31.03125,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.gate_proj",
+        "max_abs": 63.9375,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.act_fn",
+        "max_abs": 63.9375,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.up_proj",
+        "max_abs": 75.25,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.down_proj",
+        "max_abs": 63904.0,
+        "nan": 0,
+        "inf": 3,
+        "nonfinite": 3
+      },
+      {
+        "module": "blocks.31.mlp",
+        "max_abs": 63904.0,
+        "nan": 0,
+        "inf": 3,
+        "nonfinite": 3
+      },
+      {
+        "module": "blocks.31",
+        "max_abs": 64000.0,
+        "nan": 0,
+        "inf": 3,
+        "nonfinite": 3
+      },
+      {
+        "module": "merger",
+        "max_abs": 45.5,
+        "nan": 4096,
+        "inf": 0,
+        "nonfinite": 4096
+      }
+    ]
+  },
+  {
+    "image_id": "IMG_047",
+    "token_budget": 512,
+    "visual_tokens": 494,
+    "vision_failure": false,
+    "first_invalid_module": null,
+    "logits_finite": true,
+    "seconds": 0.6700407170001199,
+    "peak_vram_gib": 7.803419589996338,
+    "trace": [
+      {
+        "module": "blocks.30",
+        "max_abs": 7136.0,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.norm2",
+        "max_abs": 31.09375,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.gate_proj",
+        "max_abs": 55.53125,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.act_fn",
+        "max_abs": 55.53125,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.up_proj",
+        "max_abs": 59.125,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.down_proj",
+        "max_abs": 42208.0,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp",
+        "max_abs": 42208.0,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31",
+        "max_abs": 42368.0,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "merger",
+        "max_abs": 17.125,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      }
+    ]
+  },
+  {
+    "image_id": "IMG_047",
+    "token_budget": 768,
+    "visual_tokens": 768,
+    "vision_failure": false,
+    "first_invalid_module": null,
+    "logits_finite": true,
+    "seconds": 1.0212663259999317,
+    "peak_vram_gib": 8.079204082489014,
+    "trace": [
+      {
+        "module": "blocks.30",
+        "max_abs": 8560.0,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.norm2",
+        "max_abs": 31.03125,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.gate_proj",
+        "max_abs": 56.65625,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.act_fn",
+        "max_abs": 56.65625,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.up_proj",
+        "max_abs": 63.0625,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.down_proj",
+        "max_abs": 48608.0,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp",
+        "max_abs": 48608.0,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31",
+        "max_abs": 48672.0,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "merger",
+        "max_abs": 33.90625,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      }
+    ]
+  },
+  {
+    "image_id": "IMG_047",
+    "token_budget": 1024,
+    "visual_tokens": 972,
+    "vision_failure": false,
+    "first_invalid_module": null,
+    "logits_finite": true,
+    "seconds": 1.3357359990000077,
+    "peak_vram_gib": 8.283754348754883,
+    "trace": [
+      {
+        "module": "blocks.30",
+        "max_abs": 8232.0,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.norm2",
+        "max_abs": 31.09375,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.gate_proj",
+        "max_abs": 56.6875,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.act_fn",
+        "max_abs": 56.6875,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.up_proj",
+        "max_abs": 63.96875,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.down_proj",
+        "max_abs": 50144.0,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp",
+        "max_abs": 50144.0,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31",
+        "max_abs": 50272.0,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "merger",
+        "max_abs": 24.296875,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      }
+    ]
+  },
+  {
+    "image_id": "IMG_047",
+    "token_budget": 1280,
+    "visual_tokens": 1230,
+    "vision_failure": true,
+    "first_invalid_module": "blocks.31.mlp.down_proj",
+    "logits_finite": false,
+    "seconds": 1.8192794520000461,
+    "peak_vram_gib": 8.543331146240234,
+    "trace": [
+      {
+        "module": "blocks.30",
+        "max_abs": 8248.0,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.norm2",
+        "max_abs": 31.125,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.gate_proj",
+        "max_abs": 61.96875,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.act_fn",
+        "max_abs": 61.96875,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.up_proj",
+        "max_abs": 73.375,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.down_proj",
+        "max_abs": 46144.0,
+        "nan": 0,
+        "inf": 1,
+        "nonfinite": 1
+      },
+      {
+        "module": "blocks.31.mlp",
+        "max_abs": 46144.0,
+        "nan": 0,
+        "inf": 1,
+        "nonfinite": 1
+      },
+      {
+        "module": "blocks.31",
+        "max_abs": 46240.0,
+        "nan": 0,
+        "inf": 1,
+        "nonfinite": 1
+      },
+      {
+        "module": "merger",
+        "max_abs": 37.15625,
+        "nan": 2048,
+        "inf": 0,
+        "nonfinite": 2048
+      }
+    ]
+  },
+  {
+    "image_id": "IMG_047",
+    "token_budget": 1536,
+    "visual_tokens": 1485,
+    "vision_failure": false,
+    "first_invalid_module": null,
+    "logits_finite": true,
+    "seconds": 2.399880438999844,
+    "peak_vram_gib": 8.802186012268066,
+    "trace": [
+      {
+        "module": "blocks.30",
+        "max_abs": 9920.0,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.norm2",
+        "max_abs": 31.140625,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.gate_proj",
+        "max_abs": 57.90625,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.act_fn",
+        "max_abs": 57.90625,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.up_proj",
+        "max_abs": 63.3125,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.down_proj",
+        "max_abs": 44896.0,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp",
+        "max_abs": 44896.0,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31",
+        "max_abs": 45056.0,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "merger",
+        "max_abs": 39.59375,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      }
+    ]
+  },
+  {
+    "image_id": "IMG_047",
+    "token_budget": 1792,
+    "visual_tokens": 1564,
+    "vision_failure": true,
+    "first_invalid_module": "blocks.31.mlp.down_proj",
+    "logits_finite": false,
+    "seconds": 2.5058589620000475,
+    "peak_vram_gib": 8.881585121154785,
+    "trace": [
+      {
+        "module": "blocks.30",
+        "max_abs": 8696.0,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.norm2",
+        "max_abs": 31.09375,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.gate_proj",
+        "max_abs": 65.5,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.act_fn",
+        "max_abs": 65.5,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.up_proj",
+        "max_abs": 75.375,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.down_proj",
+        "max_abs": 61152.0,
+        "nan": 0,
+        "inf": 1,
+        "nonfinite": 1
+      },
+      {
+        "module": "blocks.31.mlp",
+        "max_abs": 61152.0,
+        "nan": 0,
+        "inf": 1,
+        "nonfinite": 1
+      },
+      {
+        "module": "blocks.31",
+        "max_abs": 61248.0,
+        "nan": 0,
+        "inf": 1,
+        "nonfinite": 1
+      },
+      {
+        "module": "merger",
+        "max_abs": 40.28125,
+        "nan": 2048,
+        "inf": 0,
+        "nonfinite": 2048
+      }
+    ]
+  },
+  {
+    "image_id": "IMG_047",
+    "token_budget": 2048,
+    "visual_tokens": 1564,
+    "vision_failure": true,
+    "first_invalid_module": "blocks.31.mlp.down_proj",
+    "logits_finite": false,
+    "seconds": 2.5019420739999987,
+    "peak_vram_gib": 8.881585121154785,
+    "trace": [
+      {
+        "module": "blocks.30",
+        "max_abs": 8696.0,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.norm2",
+        "max_abs": 31.09375,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.gate_proj",
+        "max_abs": 65.5,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.act_fn",
+        "max_abs": 65.5,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.up_proj",
+        "max_abs": 75.375,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.down_proj",
+        "max_abs": 61152.0,
+        "nan": 0,
+        "inf": 1,
+        "nonfinite": 1
+      },
+      {
+        "module": "blocks.31.mlp",
+        "max_abs": 61152.0,
+        "nan": 0,
+        "inf": 1,
+        "nonfinite": 1
+      },
+      {
+        "module": "blocks.31",
+        "max_abs": 61248.0,
+        "nan": 0,
+        "inf": 1,
+        "nonfinite": 1
+      },
+      {
+        "module": "merger",
+        "max_abs": 40.28125,
+        "nan": 2048,
+        "inf": 0,
+        "nonfinite": 2048
+      }
+    ]
+  },
+  {
+    "image_id": "IMG_022",
+    "token_budget": 512,
+    "visual_tokens": 494,
+    "vision_failure": false,
+    "first_invalid_module": null,
+    "logits_finite": true,
+    "seconds": 0.6875626969999757,
+    "peak_vram_gib": 7.803419589996338,
+    "trace": [
+      {
+        "module": "blocks.30",
+        "max_abs": 7404.0,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.norm2",
+        "max_abs": 31.03125,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.gate_proj",
+        "max_abs": 56.5625,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.act_fn",
+        "max_abs": 56.5625,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.up_proj",
+        "max_abs": 62.75,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.down_proj",
+        "max_abs": 47360.0,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp",
+        "max_abs": 47360.0,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31",
+        "max_abs": 47456.0,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "merger",
+        "max_abs": 32.5,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      }
+    ]
+  },
+  {
+    "image_id": "IMG_022",
+    "token_budget": 768,
+    "visual_tokens": 768,
+    "vision_failure": false,
+    "first_invalid_module": null,
+    "logits_finite": true,
+    "seconds": 1.048384611000074,
+    "peak_vram_gib": 8.079204082489014,
+    "trace": [
+      {
+        "module": "blocks.30",
+        "max_abs": 10496.0,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.norm2",
+        "max_abs": 31.0625,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.gate_proj",
+        "max_abs": 52.21875,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.act_fn",
+        "max_abs": 52.21875,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.up_proj",
+        "max_abs": 56.0,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.down_proj",
+        "max_abs": 41312.0,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp",
+        "max_abs": 41312.0,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31",
+        "max_abs": 41504.0,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "merger",
+        "max_abs": 31.265625,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      }
+    ]
+  },
+  {
+    "image_id": "IMG_022",
+    "token_budget": 1280,
+    "visual_tokens": 1230,
+    "vision_failure": false,
+    "first_invalid_module": null,
+    "logits_finite": true,
+    "seconds": 1.8788490760000514,
+    "peak_vram_gib": 8.543331146240234,
+    "trace": [
+      {
+        "module": "blocks.30",
+        "max_abs": 11600.0,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.norm2",
+        "max_abs": 31.0625,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.gate_proj",
+        "max_abs": 54.4375,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.act_fn",
+        "max_abs": 54.4375,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.up_proj",
+        "max_abs": 61.28125,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.down_proj",
+        "max_abs": 51200.0,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp",
+        "max_abs": 51200.0,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31",
+        "max_abs": 51296.0,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "merger",
+        "max_abs": 40.5625,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      }
+    ]
+  },
+  {
+    "image_id": "IMG_022",
+    "token_budget": 1536,
+    "visual_tokens": 1485,
+    "vision_failure": false,
+    "first_invalid_module": null,
+    "logits_finite": true,
+    "seconds": 2.457393916000001,
+    "peak_vram_gib": 8.802186012268066,
+    "trace": [
+      {
+        "module": "blocks.30",
+        "max_abs": 8176.0,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.norm2",
+        "max_abs": 31.0625,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.gate_proj",
+        "max_abs": 55.03125,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.act_fn",
+        "max_abs": 55.03125,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.up_proj",
+        "max_abs": 63.25,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.down_proj",
+        "max_abs": 51168.0,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp",
+        "max_abs": 51168.0,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31",
+        "max_abs": 51264.0,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "merger",
+        "max_abs": 42.0,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      }
+    ]
+  },
+  {
+    "image_id": "IMG_022",
+    "token_budget": 1792,
+    "visual_tokens": 1564,
+    "vision_failure": false,
+    "first_invalid_module": null,
+    "logits_finite": true,
+    "seconds": 2.5915843660000064,
+    "peak_vram_gib": 8.881585121154785,
+    "trace": [
+      {
+        "module": "blocks.30",
+        "max_abs": 8664.0,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.norm2",
+        "max_abs": 31.0625,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.gate_proj",
+        "max_abs": 56.25,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.act_fn",
+        "max_abs": 56.25,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.up_proj",
+        "max_abs": 63.75,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.down_proj",
+        "max_abs": 51296.0,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp",
+        "max_abs": 51296.0,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31",
+        "max_abs": 51360.0,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "merger",
+        "max_abs": 43.65625,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      }
+    ]
+  },
+  {
+    "image_id": "IMG_022",
+    "token_budget": 2048,
+    "visual_tokens": 1564,
+    "vision_failure": false,
+    "first_invalid_module": null,
+    "logits_finite": true,
+    "seconds": 2.6009676389999186,
+    "peak_vram_gib": 8.881585121154785,
+    "trace": [
+      {
+        "module": "blocks.30",
+        "max_abs": 8664.0,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.norm2",
+        "max_abs": 31.0625,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.gate_proj",
+        "max_abs": 56.25,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.act_fn",
+        "max_abs": 56.25,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.up_proj",
+        "max_abs": 63.75,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp.down_proj",
+        "max_abs": 51296.0,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31.mlp",
+        "max_abs": 51296.0,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "blocks.31",
+        "max_abs": 51360.0,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      },
+      {
+        "module": "merger",
+        "max_abs": 43.65625,
+        "nan": 0,
+        "inf": 0,
+        "nonfinite": 0
+      }
+    ]
+  }
+]
